@@ -3,6 +3,7 @@
 A clean, responsive **Streamlit** weather intelligence and rule-based agriculture advisory dashboard built in **Python** using the **OpenWeatherMap API** (with an optional **Open-Meteo** live fallback). Designed for the general public and farmers—with **Madhya Pradesh (Bhopal)** as the default region and pan-India city/district search—converting real-time weather and 5-day forecast data into transparent **English / हिंदी** guidance.
 
 ---
+🔗 **Live Demo:** [Smart Weather Forecasting](https://smart-weather-forecasting.streamlit.app)
 
 ## Key Features
 
